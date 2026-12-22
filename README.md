@@ -6,7 +6,7 @@ Greetings! I am Sayma Siddiqa, an M.Sc. (Engg.) student in Information and Commu
 - 🌱 I’m currently exploring **adaptive RAW mechanisms, network optimization, and performance evaluation of IEEE 802.11ah networks**
 - 💬 Ask me about **Python, MATLAB, C/C++, discrete-event simulation, IoT, wireless networks, and network protocol design**
 - 📫 How to reach me: **siddiqasayma@gmail.com**
-- 📄 Know about my experiences [My Resume](https://drive.google.com/file/d/1KeWKVc1ncPT4pNBj-L92zam0gIsMuAjn/view?usp=sharing)
+- 📄 Know about my experiences [My Resume](https://drive.google.com/file/d/1FWutHQabz_u5kGfBXzXtvGHwWlpmdxOX/view?usp=sharing)
 
 ### Connect with me:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sayma-siddiqa-63b36420a/)
